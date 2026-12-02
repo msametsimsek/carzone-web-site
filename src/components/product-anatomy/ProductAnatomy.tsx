@@ -1,3 +1,4 @@
+import { publicAsset } from '../../lib/publicAsset';
 import { useEffect, useId, useRef, useState } from 'react';
 import { Link } from 'react-router';
 import { animate, motion, useMotionValue, useReducedMotion, useScroll, useTransform } from 'motion/react';
@@ -12,7 +13,7 @@ const modes: ProductMode[] = ['ppf', 'multimedia'];
 function LayerArt({ layer }: { layer: Layer }) {
   const [failed, setFailed] = useState(false);
   useEffect(() => setFailed(false), [layer.image]);
-  if (layer.image && !failed) return <img src={layer.image} alt="" width="480" height="300" loading="lazy" decoding="async" draggable={false} onError={() => setFailed(true)} />;
+  if (layer.image && !failed) return <img src={publicAsset(layer.image)} alt="" width="480" height="300" loading="lazy" decoding="async" draggable={false} onError={() => setFailed(true)} />;
   return <svg viewBox="0 0 320 190" aria-hidden="true">
     <rect x="8" y="8" width="304" height="174" rx="16" fill={layer.color} fillOpacity={layer.kind === 'film' ? '.55' : '1'} stroke="#ffffff" strokeOpacity=".65" />
     {layer.kind === 'film' && <path d="M25 145L265 25M60 170L295 50" stroke="white" strokeOpacity=".35" strokeWidth="3" />}

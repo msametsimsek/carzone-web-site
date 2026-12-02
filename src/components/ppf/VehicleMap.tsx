@@ -1,3 +1,4 @@
+import { publicAsset } from '../../lib/publicAsset';
 import {useId,useState} from 'react';
 import {coverageArtwork} from '../product-anatomy/data.js';
 import {regions} from './config';
@@ -9,7 +10,7 @@ export default function VehicleMap({selected,onToggle}:{selected:readonly string
  <defs><radialGradient id={id+'-glow'}><stop stopColor="#fc9d22" stopOpacity=".18"/><stop offset="1" stopColor="#fc9d22" stopOpacity="0"/></radialGradient></defs>
  <ellipse cx="550" cy="940" rx="520" ry="840" fill={'url(#'+id+'-glow)'}/>
  <g transform="translate(996 56) rotate(90)">
- {failed?<path d={coverageArtwork.zones.full} fillRule="evenodd" fill="#a62b32"/>:<image href={coverageArtwork.image} width={1688} height={891} onError={()=>setFailed(true)}/>}
+ {failed?<path d={coverageArtwork.zones.full} fillRule="evenodd" fill="#a62b32"/>:<image href={publicAsset(coverageArtwork.image)} width={1688} height={891} onError={()=>setFailed(true)}/>}
  {regions.map(region=><g key={region.id} className="ppf-region" role="checkbox" aria-label={region.label} aria-checked={selected.includes(region.id)} tabIndex={0} onClick={()=>{setHovered(region.id);onToggle(region.id);}} onKeyDown={event=>{if(event.key===' '||event.key==='Enter'){event.preventDefault();onToggle(region.id);}}} onFocus={()=>setHovered(region.id)} onBlur={()=>setHovered(null)} onPointerEnter={event=>{if(event.pointerType==='mouse')setHovered(region.id);}} onPointerLeave={event=>{if(event.pointerType==='mouse')setHovered(null);}}>
  <title>{region.label+' · '+region.description}</title><path d={region.path} fillRule="evenodd" className="ppf-region-hit"/><path d={region.path} fillRule="evenodd" className={'ppf-region-shape'+(selected.includes(region.id)?' is-selected':'')+(hovered===region.id?' is-hovered':'')}/>
  <circle cx={region.point[0]} cy={region.point[1]} r="90" className="ppf-dot-hit"/><circle cx={region.point[0]} cy={region.point[1]} r="27" className={'ppf-dot'+(selected.includes(region.id)?' is-selected':'')}/><g transform={'translate('+region.point.join(' ')+') rotate(-90)'} className="ppf-dot-symbol" aria-hidden="true"><path d={selected.includes(region.id)?'M-10 0l7 7 15-17':'M-10 0H10M0-10V10'}/></g>

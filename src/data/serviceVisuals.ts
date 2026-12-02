@@ -1,3 +1,4 @@
+import { publicAsset } from '../lib/publicAsset';
 
 import type { Service } from './services';
 import { homeServiceVisuals } from './homeVisuals';
@@ -5,15 +6,15 @@ import { asset } from '../lib/assets';
 
 const additional: Record<string, {src: string; alt: string}> = {
   'cam-filmi': {
-    src: '/images/simulators/car-side.webp',
+    src: publicAsset('/images/simulators/car-side.webp'),
     alt: 'Koyu yan camlı SUV — cam filmi görünümü için temsili fotoğraf',
   },
   facelift: {
-    src: '/images/services/facelift.jpg',
+    src: publicAsset('/images/services/facelift.jpg'),
     alt: 'Modern far, ızgara ve ön gövde tasarımı — temsili fotoğraf',
   },
   'paket-donusumu': {
-    src: '/images/services/package.jpg',
+    src: publicAsset('/images/services/package.jpg'),
     alt: 'Sportif ızgara ve ön tampon tasarımı — temsili fotoğraf',
   },
 };

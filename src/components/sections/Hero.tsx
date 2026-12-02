@@ -1,3 +1,4 @@
+import { publicAsset } from '../../lib/publicAsset';
 import { useId, useState } from 'react';
 import { Link } from 'react-router';
 import { sideArtwork } from '../simulators/vehicleArtwork';
@@ -25,7 +26,7 @@ const slides = [
     to: '/hizmetler/multimedya',
     action: 'Multimedyayı incele',
     service: 'multimedya',
-    image: '/images/home/multimedia.jpg',
+    image: publicAsset('/images/home/multimedia.jpg'),
     alt: 'Araç konsoluna entegre multimedya ekranı',
     caption: 'Temsili hizmet fotoğrafı · Özellikler seçilen ürün ve araca göre değişir.',
   },
@@ -38,7 +39,7 @@ const slides = [
     to: '/hizmetler/ambiyans',
     action: 'Ambiyansı incele',
     service: 'ambiyans',
-    image: '/images/home/ambient.jpg',
+    image: publicAsset('/images/home/ambient.jpg'),
     alt: 'Mor ambiyans aydınlatmalı araç içi',
     caption: 'Temsili hizmet fotoğrafı · Uygulama alanları araç üzerinde değerlendirilir.',
   },

@@ -1,6 +1,7 @@
+import { publicAsset } from '../../lib/publicAsset';
 // Coordinates use the original 1600 × 893 photograph. Replace the image and masks together.
 export const sideArtwork = {
-  image: '/images/simulators/car-side.webp', width: 1600, height: 893,
+  image: publicAsset('/images/simulators/car-side.webp'), width: 1600, height: 893,
   frontSide: 'M748 257 Q841 257 913 294 L1021 368 L975 378 L756 376 Z',
   rearSide: 'M493 264 L696 256 L719 375 L470 372 Z M351 270 L470 265 L443 371 L283 365 Q294 327 321 295 Z',
   body: 'M124 519 L139 403 L170 377 L215 277 L211 263 Q291 230 488 235 L802 236 Q895 243 980 306 L1093 379 L1265 393 L1419 432 L1456 478 L1460 601 L1384 634 Q1405 505 1291 480 Q1180 454 1134 552 L1114 654 L515 655 Q503 500 397 483 Q273 465 245 632 L139 610 Z M748 257 Q841 257 913 294 L1021 368 L975 378 L756 376 Z M493 264 L696 256 L719 375 L470 372 Z M351 270 L470 265 L443 371 L283 365 Q294 327 321 295 Z M963 345 Q1008 338 1047 376 L1042 397 L973 392 Z',
