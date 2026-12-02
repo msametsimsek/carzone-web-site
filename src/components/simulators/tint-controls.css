@@ -1,0 +1,32 @@
+.cz-tint-controls .cz-window-tabs button{display:flex;align-items:center;gap:9px;min-height:70px;padding:12px;text-align:left;font-size:13px}
+.cz-tint-check{display:grid;place-items:center;flex:0 0 24px;width:24px;height:24px;border:1px solid #c5cbd0;border-radius:6px;font-size:15px}
+.cz-window-tabs button[aria-pressed=true] .cz-tint-check{background:#e38a0b;border-color:#e38a0b;color:#fff}
+.cz-tint-controls .cz-window-tabs small{display:block;margin-top:5px;font-size:11px;font-weight:400;color:#687078}
+.cz-tint-shortcuts{display:flex;gap:18px;flex-wrap:wrap}.cz-tint-shortcuts button{background:none;border:0;padding:5px 0;min-height:36px;text-decoration:underline;color:#845000;font-size:13px}
+.cz-tint-range{border:1px solid #e3d5bf;border-radius:16px;padding:20px;background:#fffbf4}
+.cz-tint-range label{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;font-weight:600}
+.cz-tint-range input[type=range]{width:100%;min-height:44px;margin:8px 0;accent-color:#d68000;cursor:pointer}
+.cz-tint-range-ends{display:flex;justify-content:space-between;gap:12px;font-size:12px;margin-bottom:14px}
+.cz-tint-range p{font-size:12px}.cz-tint-range .cz-tint-selection{margin:12px 0}.cz-tint-range .cz-secondary{width:100%;font-size:12px}
+.cz-tint-controls button:disabled,.cz-tint-controls input:disabled{opacity:.45;cursor:not-allowed}
+.cz-tint-calculation{border-top:1px solid #e1e4e7;padding-top:16px}.cz-tint-calculation summary{cursor:pointer;font-size:13px;font-weight:600;padding:7px 0}.cz-tint-calculation .cz-field{margin-top:15px}.cz-tint-calculation p{font-size:12px;margin-top:10px}
+
+/* Scoped to the window-tint tool: PPF/color workspaces retain their layout. */
+@media(min-width:992px){
+ .cz-tint-workspace>.cz-stage{position:sticky;top:128px;max-height:calc(100dvh - 148px);overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+ .cz-tint-workspace .cz-photo-car{max-height:calc(100dvh - 360px);min-height:150px}
+}
+@media(max-width:991px){
+ .cz-tint-workspace>.cz-controls{max-height:min(620px,62svh);overflow-y:auto;overscroll-behavior-y:contain;scrollbar-gutter:stable;scroll-padding-block:20px}
+ .cz-tint-workspace>.cz-controls:focus-visible{outline:3px solid #d68000;outline-offset:3px}
+}
+@media(max-height:600px) and (min-width:992px){.cz-tint-workspace>.cz-stage{position:static;max-height:none}.cz-tint-workspace .cz-photo-car{max-height:none}}
+@media(max-width:991px){
+ .cz-tint-workspace>.cz-stage{position:sticky;top:96px;z-index:3;padding:12px;max-height:38svh;overflow-y:auto;scrollbar-gutter:stable;border:1px solid #44505a;box-shadow:0 6px 20px #0002}
+ .cz-tint-workspace .cz-photo-car{height:23svh;max-height:210px;min-height:100px;width:100%;margin:8px 0 0}
+ .cz-tint-workspace .cz-hidden-glass{display:none}
+ .cz-tint-workspace .cz-toolbar{flex-wrap:nowrap;gap:8px}
+ .cz-tint-workspace .cz-toolbar button{font-size:11px;padding:7px;min-height:36px;flex:1}
+ .cz-tint-workspace .cz-caption{font-size:10px;line-height:1.5;margin-top:7px}
+ .cz-tint-workspace>.cz-controls{max-height:50svh;min-height:220px}
+}

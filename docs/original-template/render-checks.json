@@ -1,0 +1,70 @@
+{
+  "kind": "ReactDOMServer verification, not browser interaction or production SSR",
+  "results": [
+    {
+      "url": "/",
+      "render": "passed",
+      "htmlBytes": 7433
+    },
+    {
+      "url": "/about",
+      "render": "passed",
+      "htmlBytes": 5631
+    },
+    {
+      "url": "/models",
+      "render": "passed",
+      "htmlBytes": 9953
+    },
+    {
+      "url": "/models?q=carolo",
+      "render": "passed",
+      "htmlBytes": 6843
+    },
+    {
+      "url": "/models?type=featured",
+      "render": "passed",
+      "htmlBytes": 6612
+    },
+    {
+      "url": "/models?q=not-a-vehicle",
+      "render": "passed",
+      "htmlBytes": 3663
+    },
+    {
+      "url": "/models/carolo-1",
+      "render": "passed",
+      "htmlBytes": 5941
+    },
+    {
+      "url": "/models/voluptate-3",
+      "render": "passed",
+      "htmlBytes": 5712
+    },
+    {
+      "url": "/models/unknown",
+      "render": "passed",
+      "htmlBytes": 2741
+    },
+    {
+      "url": "/prices",
+      "render": "passed",
+      "htmlBytes": 4635
+    },
+    {
+      "url": "/featured",
+      "render": "passed",
+      "htmlBytes": 5334
+    },
+    {
+      "url": "/contact?vehicle=carolo-1",
+      "render": "passed",
+      "htmlBytes": 4618
+    },
+    {
+      "url": "/missing",
+      "render": "passed",
+      "htmlBytes": 2715
+    }
+  ]
+}

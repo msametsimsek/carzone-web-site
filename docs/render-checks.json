@@ -1,0 +1,65 @@
+{
+  "kind": "ReactDOMServer verification, not browser interaction or production SSR",
+  "results": [
+    {
+      "url": "/",
+      "render": "passed",
+      "htmlBytes": 16606
+    },
+    {
+      "url": "/hakkimizda",
+      "render": "passed",
+      "htmlBytes": 6721
+    },
+    {
+      "url": "/hizmetler",
+      "render": "passed",
+      "htmlBytes": 11503
+    },
+    {
+      "url": "/hizmetler?q=PPF",
+      "render": "passed",
+      "htmlBytes": 7074
+    },
+    {
+      "url": "/hizmetler?q=bulunmayan",
+      "render": "passed",
+      "htmlBytes": 6339
+    },
+    {
+      "url": "/hizmetler/ppf",
+      "render": "passed",
+      "htmlBytes": 11991
+    },
+    {
+      "url": "/hizmetler/bilinmiyor",
+      "render": "passed",
+      "htmlBytes": 5904
+    },
+    {
+      "url": "/araclar/ppf-paket-secici",
+      "render": "passed",
+      "htmlBytes": 19675
+    },
+    {
+      "url": "/teklif",
+      "render": "passed",
+      "htmlBytes": 7083
+    },
+    {
+      "url": "/uygulamalar",
+      "render": "passed",
+      "htmlBytes": 6790
+    },
+    {
+      "url": "/iletisim?hizmet=ppf",
+      "render": "passed",
+      "htmlBytes": 7922
+    },
+    {
+      "url": "/missing",
+      "render": "passed",
+      "htmlBytes": 5897
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "viewportChecks": [
+    {
+      "width": 390,
+      "route": "/",
+      "overflow": false,
+      "title": "Home | Oberlo"
+    },
+    {
+      "width": 390,
+      "route": "/about",
+      "overflow": false,
+      "title": "About Oberlo | Oberlo"
+    },
+    {
+      "width": 390,
+      "route": "/models",
+      "overflow": false,
+      "title": "Our Models | Oberlo"
+    },
+    {
+      "width": 390,
+      "route": "/models/carolo-1",
+      "overflow": false,
+      "title": "New Carolo car | Oberlo"
+    },
+    {
+      "width": 390,
+      "route": "/models/voluptate-3",
+      "overflow": false,
+      "title": "Voluptate | Oberlo"
+    },
+    {
+      "width": 390,
+      "route": "/prices",
+      "overflow": false,
+      "title": "Vehicle Prices | Oberlo"
+    },
+    {
+      "width": 390,
+      "route": "/featured",
+      "overflow": false,
+      "title": "Featured Vehicles | Oberlo"
+    },
+    {
+      "width": 390,
+      "route": "/contact",
+      "overflow": false,
+      "title": "Get in Touch | Oberlo"
+    },
+    {
+      "width": 390,
+      "route": "/not-found",
+      "overflow": false,
+      "title": "Page Not Found | Oberlo"
+    },
+    {
+      "width": 390,
+      "route": "/models/unknown",
+      "overflow": false,
+      "title": "Page Not Found | Oberlo"
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "overflow": false,
+      "title": "Home | Oberlo"
+    },
+    {
+      "width": 768,
+      "route": "/about",
+      "overflow": false,
+      "title": "About Oberlo | Oberlo"
+    },
+    {
+      "width": 768,
+      "route": "/models",
+      "overflow": false,
+      "title": "Our Models | Oberlo"
+    },
+    {
+      "width": 768,
+      "route": "/models/carolo-1",
+      "overflow": false,
+      "title": "New Carolo car | Oberlo"
+    },
+    {
+      "width": 768,
+      "route": "/models/voluptate-3",
+      "overflow": false,
+      "title": "Voluptate | Oberlo"
+    },
+    {
+      "width": 768,
+      "route": "/prices",
+      "overflow": false,
+      "title": "Vehicle Prices | Oberlo"
+    },
+    {
+      "width": 768,
+      "route": "/featured",
+      "overflow": false,
+      "title": "Featured Vehicles | Oberlo"
+    },
+    {
+      "width": 768,
+      "route": "/contact",
+      "overflow": false,
+      "title": "Get in Touch | Oberlo"
+    },
+    {
+      "width": 768,
+      "route": "/not-found",
+      "overflow": false,
+      "title": "Page Not Found | Oberlo"
+    },
+    {
+      "width": 768,
+      "route": "/models/unknown",
+      "overflow": false,
+      "title": "Page Not Found | Oberlo"
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "overflow": false,
+      "title": "Home | Oberlo"
+    },
+    {
+      "width": 1440,
+      "route": "/about",
+      "overflow": false,
+      "title": "About Oberlo | Oberlo"
+    },
+    {
+      "width": 1440,
+      "route": "/models",
+      "overflow": false,
+      "title": "Our Models | Oberlo"
+    },
+    {
+      "width": 1440,
+      "route": "/models/carolo-1",
+      "overflow": false,
+      "title": "New Carolo car | Oberlo"
+    },
+    {
+      "width": 1440,
+      "route": "/models/voluptate-3",
+      "overflow": false,
+      "title": "Voluptate | Oberlo"
+    },
+    {
+      "width": 1440,
+      "route": "/prices",
+      "overflow": false,
+      "title": "Vehicle Prices | Oberlo"
+    },
+    {
+      "width": 1440,
+      "route": "/featured",
+      "overflow": false,
+      "title": "Featured Vehicles | Oberlo"
+    },
+    {
+      "width": 1440,
+      "route": "/contact",
+      "overflow": false,
+      "title": "Get in Touch | Oberlo"
+    },
+    {
+      "width": 1440,
+      "route": "/not-found",
+      "overflow": false,
+      "title": "Page Not Found | Oberlo"
+    },
+    {
+      "width": 1440,
+      "route": "/models/unknown",
+      "overflow": false,
+      "title": "Page Not Found | Oberlo"
+    }
+  ],
+  "interactions": [
+    "mobile menu",
+    "search",
+    "empty state and reset",
+    "featured filter",
+    "price sorting",
+    "hero search",
+    "detail link and refresh",
+    "vehicle preselection",
+    "contact validation and honest status",
+    "legacy URL redirects"
+  ],
+  "errors": []
+}

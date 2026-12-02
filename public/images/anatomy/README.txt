@@ -1,0 +1,1 @@
+Katman görsellerini bu klasöre koyun. data.js içindeki image alanında /images/anatomy/dosya.webp kullanın. Tüm görseller aynı boyutta şeffaf tuval ve aynı hizalamada olmalı. image null iken şematik SVG kullanılır.

@@ -1,0 +1,50 @@
+import assert from 'node:assert/strict';
+import {createServer} from 'vite';
+import {createElement} from 'react';
+import {renderToString} from 'react-dom/server';
+import {MemoryRouter,Routes,Route} from 'react-router';
+const vite=await createServer({server:{middlewareMode:true},appType:'custom'});
+try{
+ const {parseQuote,buildQuoteMessage,validateVehicle}=await vite.ssrLoadModule('/src/components/quote/quote.ts');
+ const input=new URLSearchParams({hizmet:'ppf',anatomy:'ppf',katman:'tpu',marka:'Volkswagen',model:'Golf',yil:'2022',not:'Ön bölgeyi korumak istiyorum.'});
+ input.append('paket','hood');input.append('paket','bumper');
+ const draft=parseQuote(input), message=buildQuoteMessage(draft);
+ assert.deepEqual(draft.packages,['hood','bumper']);
+ assert.ok(message.includes('Volkswagen / Golf / 2022'));
+ assert.ok(message.includes('Ön Kaput, Ön Tampon'));
+ assert.ok(message.includes('Darbe emici TPU'));
+ assert.ok(message.includes('Ön bölgeyi korumak istiyorum.'));
+ assert.equal(validateVehicle(draft),'');
+ assert.ok(validateVehicle({...draft,year:'9999'}));
+ assert.ok(validateVehicle({...draft,brand:' '}));
+ assert.ok(validateVehicle({...draft,year:'20x2'}));
+ assert.equal(parseQuote(new URLSearchParams('hizmet=multimedya&paket=hood&anatomy=ppf&katman=tpu')).packages.length,0);
+ assert.equal(parseQuote(new URLSearchParams('hizmet=multimedya&anatomy=ppf&katman=tpu')).layer,'');
+ assert.equal(parseQuote(new URLSearchParams('hizmet=unknown')).serviceId,'');
+ assert.deepEqual(parseQuote(new URLSearchParams('hizmet=ppf&paket=hood&paket=full')).packages,['full']);
+ const {default:QuotePage}=await vite.ssrLoadModule('/src/pages/PricesPage.tsx');
+ const quote=renderToString(createElement(MemoryRouter,{initialEntries:['/teklif?'+input.toString()]},createElement(QuotePage)));
+ assert.ok(quote.includes('Ön Kaput + Ön Tampon'));
+ assert.ok(quote.includes('aria-current="step"'));
+ assert.ok(quote.includes('value="ppf" selected=""'));
+ const {default:Contact}=await vite.ssrLoadModule('/src/pages/ContactPage.tsx');
+ const contact=renderToString(createElement(MemoryRouter,{initialEntries:['/iletisim?'+input.toString()]},createElement(Contact)));
+ assert.ok(contact.includes('Volkswagen / Golf / 2022'));
+ assert.match(contact,/readonly=""/i);
+ assert.ok(contact.includes('Mesajı Kopyala'));
+ const escaped=new URLSearchParams({hizmet:'ppf',not:'<img src=x onerror=alert(1)>'});
+ const html=renderToString(createElement(MemoryRouter,{initialEntries:['/iletisim?'+escaped.toString()]},createElement(Contact)));
+ assert.equal(html.includes('<img src=x onerror='),false);
+ const {services}=await vite.ssrLoadModule('/src/data/services.ts');
+ const {serviceGuides}=await vite.ssrLoadModule('/src/data/serviceGuides.ts');
+ const {default:Detail}=await vite.ssrLoadModule('/src/pages/ModelDetailsPage.tsx');
+ for(const service of services){
+  assert.ok(serviceGuides[service.id]);
+  const detail=renderToString(createElement(MemoryRouter,{initialEntries:['/hizmetler/'+service.id]},createElement(Routes,null,createElement(Route,{path:'/hizmetler/:id',element:createElement(Detail)}))));
+  assert.ok(detail.includes(serviceGuides[service.id].headline));
+  assert.equal((detail.match(/<details/g)||[]).length,2);
+  assert.ok(detail.includes('/teklif?hizmet='+service.id));
+ }
+ console.log('Quote: validation, PPF context, full-body normalization, service isolation, message escaping and all six service guides passed.');
+ console.log('SSR checks do not verify clipboard/browser gestures or physical-device layout.');
+}finally{await vite.close();}

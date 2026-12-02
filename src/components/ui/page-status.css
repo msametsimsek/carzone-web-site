@@ -1,0 +1,7 @@
+.cz-page-status{min-height:55svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 24px;color:#33414d;background:#f7f7f4}
+.cz-page-status h1{font-size:clamp(26px,4vw,38px);font-weight:600;line-height:1.3;margin:0 0 12px;padding:0}
+.cz-page-status p{font-size:14px;line-height:1.8;margin:0 0 16px;max-width:480px}
+.cz-page-status .cz-page-status-kicker{font-size:10px;letter-spacing:.15em;color:#936024}
+.cz-page-status-actions{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap}
+.cz-page-status-actions a{min-height:44px;display:inline-flex;align-items:center;color:#81551f}
+.cz-page-status[role=status]{min-height:60svh}

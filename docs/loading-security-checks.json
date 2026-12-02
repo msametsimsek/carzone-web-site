@@ -1,0 +1,112 @@
+{
+  "kind": "SSR, file and known-pattern checks; not browser/real-device or complete penetration test",
+  "routes": [
+    {
+      "route": "/",
+      "ssr": "passed"
+    },
+    {
+      "route": "/hakkimizda",
+      "ssr": "passed"
+    },
+    {
+      "route": "/hizmetler",
+      "ssr": "passed"
+    },
+    {
+      "route": "/araclar",
+      "ssr": "passed"
+    },
+    {
+      "route": "/urunler",
+      "ssr": "passed"
+    },
+    {
+      "route": "/teklif",
+      "ssr": "passed"
+    },
+    {
+      "route": "/iletisim",
+      "ssr": "passed"
+    },
+    {
+      "route": "/uygulamalar",
+      "ssr": "passed"
+    },
+    {
+      "route": "/rehber",
+      "ssr": "passed"
+    },
+    {
+      "route": "/araclar/ppf-paket-secici",
+      "ssr": "passed"
+    },
+    {
+      "route": "/araclar/cam-filmi-simulatoru",
+      "ssr": "passed"
+    },
+    {
+      "route": "/araclar/renkli-ppf-konfigurator",
+      "ssr": "passed"
+    },
+    {
+      "route": "/araclar/cam-filmi-gecirgenlik-hesaplayici",
+      "ssr": "passed"
+    },
+    {
+      "route": "/hizmetler/multimedya",
+      "ssr": "passed"
+    },
+    {
+      "route": "/hizmetler/ambiyans",
+      "ssr": "passed"
+    },
+    {
+      "route": "/hizmetler/ppf",
+      "ssr": "passed"
+    },
+    {
+      "route": "/hizmetler/cam-filmi",
+      "ssr": "passed"
+    },
+    {
+      "route": "/hizmetler/facelift",
+      "ssr": "passed"
+    },
+    {
+      "route": "/hizmetler/paket-donusumu",
+      "ssr": "passed"
+    },
+    {
+      "route": "/rehber/ppf-kapsami-nasil-secilir",
+      "ssr": "passed"
+    },
+    {
+      "route": "/rehber/cam-filmi-simulatoru-nasil-kullanilir",
+      "ssr": "passed"
+    },
+    {
+      "route": "/rehber/vlt-nasil-hesaplanir",
+      "ssr": "passed"
+    },
+    {
+      "route": "/rehber/renkli-ppf-secimi",
+      "ssr": "passed"
+    },
+    {
+      "route": "/rehber/multimedya-uyumluluk-hazirligi",
+      "ssr": "passed"
+    },
+    {
+      "route": "/rehber/teklif-ve-ziyaret-hazirligi",
+      "ssr": "passed"
+    },
+    {
+      "route": "/missing",
+      "ssr": "passed"
+    }
+  ],
+  "fontFiles": 8,
+  "privateBuildFiles": 0,
+  "knownSecretPatterns": 0
+}

@@ -1,0 +1,145 @@
+.header_section .custom_nav-container{overflow:visible}
+.cz-nav-group{position:relative;min-width:0}
+#navbarSupportedContent .cz-nav-trigger{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;background:transparent;border:0;color:#1b1b1b;font-family:inherit;cursor:pointer;line-height:1.5}
+.cz-chevron{font-size:17px;transition:transform 180ms}
+.cz-nav-trigger[aria-expanded=true] .cz-chevron{transform:rotate(180deg)}
+.cz-subnav{position:absolute;top:calc(100% + 8px);left:0;width:max-content;min-width:250px;max-width:min(330px,calc(100vw - 40px));list-style:none;margin:0;padding:8px;background:#fff;border:1px solid #e9e6e1;border-radius:16px;box-shadow:0 16px 45px #1112;z-index:110;text-align:left}
+.cz-subnav[hidden]{display:none!important}
+.cz-subnav li{margin:0;padding:0;float:none;width:100%}
+.cz-subnav a{display:flex;justify-content:space-between;gap:16px;align-items:center;color:#252525!important;padding:12px 13px;min-height:44px;border-radius:9px;font-size:13px;line-height:1.5;white-space:normal;text-transform:none}
+.cz-subnav a:hover,.cz-subnav a.is-current{background:#fff1dc;color:#8b4a00!important}
+.cz-subnav a span{color:#b56c00}
+@media(max-width:991px){
+ #navbarSupportedContent .cz-nav-trigger{justify-content:space-between;text-align:left}
+ .cz-subnav{position:static;min-width:0;max-width:100%;width:100%;box-shadow:none;background:#faf9f6;margin:0 0 6px;padding:6px;border-radius:10px}
+ .header_section .navigation.is-open{max-height:calc(100dvh - 170px - env(safe-area-inset-bottom,0px));overflow-y:auto;overscroll-behavior:contain}
+}
+@media(max-width:767px){
+ .header_section .menu-toggle{display:flex!important;align-items:center;justify-content:center;margin-left:6px;padding:6px;min-width:36px;min-height:44px;border:0}
+ .header_section .navigation{display:none!important}
+ .header_section .navigation.is-open{display:block!important;width:100%;flex-basis:100%}
+ .header_section .mobile-ppf-link{border:0;margin-left:auto;gap:4px;min-width:68px;padding:8px}
+ .header_section .mobile-brand{margin:0;padding:6px 9px}
+}
+@media(prefers-reduced-motion:reduce){.cz-chevron{transition:none}}
+
+/* Independent logo column: no scaled background or shared quote cell. */
+@media(min-width:992px){
+ .header_section .custom_nav-container{padding:10px 20px;min-height:86px}
+ #navbarSupportedContent>.navbar-nav{grid-template-columns:repeat(3,minmax(0,1fr)) 176px repeat(3,minmax(0,1fr));column-gap:12px;padding:0;margin:0;width:100%}
+ #navbarSupportedContent>.navbar-nav>.nav-item{display:flex;align-items:center;justify-content:center;min-width:0;gap:0}
+ #navbarSupportedContent>.navbar-nav>.nav-item>.nav-link{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:12px 6px;margin:0;line-height:1.4;font-size:12px;white-space:nowrap}
+ #navbarSupportedContent>.navbar-nav>.cz-brand-slot{display:flex;align-items:center;justify-content:center;padding:0 10px}
+ .cz-center-brand{display:flex;align-items:center;justify-content:center;min-width:0;width:100%;min-height:76px;padding:15px 12px;border-radius:16px;background:var(--accent);font-weight:700;text-align:center}
+ .cz-center-brand .carzone-wordmark{font-size:20px}
+ .cz-center-brand .carzone-wordmark small{font-size:7px;letter-spacing:2.3px}
+}
+.cz-chevron{display:block;flex:0 0 16px;width:16px;height:16px;vertical-align:middle;transform-origin:center}
+.mobile-ppf-link[aria-expanded=true] .cz-chevron{transform:rotate(180deg)}
+@media(min-width:1200px){
+ #navbarSupportedContent>.navbar-nav{grid-template-columns:repeat(3,minmax(0,1fr)) 200px repeat(3,minmax(0,1fr));column-gap:18px}
+ #navbarSupportedContent>.navbar-nav>.nav-item>.nav-link{font-size:13px}
+ .cz-center-brand{min-height:82px}
+ .cz-center-brand .carzone-wordmark{font-size:22px}
+}
+@media(max-width:991px){#navbarSupportedContent>.navbar-nav>.cz-brand-slot{display:none}.mobile-ppf-link .cz-chevron{width:14px;height:14px;flex-basis:14px}}
+
+/* CARZONE_PRODUCTS_MENU_V1 */
+@media(min-width:992px) {
+  #navbarSupportedContent>.navbar-nav {
+    grid-template-columns:
+      repeat(4,minmax(0,3fr)) 152px repeat(3,minmax(0,4fr));
+    column-gap:6px;
+  }
+  #navbarSupportedContent>.navbar-nav>.nav-item>.nav-link {
+    font-size:11.5px;
+    padding-inline:3px;
+    gap:4px;
+  }
+  .cz-center-brand .carzone-wordmark { font-size:18px; }
+}
+@media(min-width:1200px) {
+  #navbarSupportedContent>.navbar-nav {
+    grid-template-columns:
+      repeat(4,minmax(0,3fr)) 176px repeat(3,minmax(0,4fr));
+    column-gap:10px;
+  }
+  #navbarSupportedContent>.navbar-nav>.nav-item>.nav-link {
+    font-size:12px;
+    padding-inline:5px;
+    gap:6px;
+  }
+  .cz-center-brand .carzone-wordmark { font-size:21px; }
+}
+
+
+/* CARZONE_DESKTOP_COMPACT_V1 */
+@media(min-width:992px){
+  .header_section{padding:8px 0}
+
+  .header_section>.container{max-width:1180px}
+
+  .header_section .custom_nav-container{
+    min-height:72px;
+    padding:8px 16px;
+    border-radius:20px;
+  }
+
+  #navbarSupportedContent>.navbar-nav{
+    grid-template-columns:
+      repeat(4,minmax(0,3fr)) 128px repeat(3,minmax(0,4fr));
+    column-gap:6px;
+  }
+
+  #navbarSupportedContent>.navbar-nav>.cz-brand-slot{
+    padding:0 4px;
+  }
+
+  #navbarSupportedContent>.navbar-nav>.nav-item>.nav-link{
+    min-height:44px;
+    padding:10px 3px;
+    font-size:11.5px;
+    gap:5px;
+  }
+
+  .header_section .cz-center-brand{
+    min-height:56px;
+    padding:10px 8px;
+    border-radius:13px;
+  }
+
+  .header_section .cz-center-brand .carzone-wordmark{
+    font-size:18px;
+    letter-spacing:.8px;
+  }
+
+  .header_section .cz-center-brand .carzone-wordmark small{
+    font-size:6px;
+    letter-spacing:1.8px;
+    margin-top:5px;
+  }
+
+  .header_section .cz-chevron{
+    width:14px;
+    height:14px;
+    flex-basis:14px;
+  }
+}
+
+@media(min-width:1200px){
+  #navbarSupportedContent>.navbar-nav{
+    grid-template-columns:
+      repeat(4,minmax(0,3fr)) 144px repeat(3,minmax(0,4fr));
+    column-gap:8px;
+  }
+
+  #navbarSupportedContent>.navbar-nav>.nav-item>.nav-link{
+    font-size:12px;
+  }
+
+  .header_section .cz-center-brand{min-height:60px}
+
+  .header_section .cz-center-brand .carzone-wordmark{
+    font-size:19px;
+  }
+}
