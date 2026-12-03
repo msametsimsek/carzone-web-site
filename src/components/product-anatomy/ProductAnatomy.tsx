@@ -1,3 +1,4 @@
+import DirectionIcon from '../ui/DirectionIcon';
 import { publicAsset } from '../../lib/publicAsset';
 import { useEffect, useId, useRef, useState } from 'react';
 import { Link } from 'react-router';
@@ -86,10 +87,10 @@ function ProductScene({ mode }: { mode: ProductMode }) {
         <h3>{selected.name}</h3>
         <p>{selected.description}</p>
         <dl className="ca-metrics">{selected.metrics.map(metric => <div key={metric.label}><dt>{metric.label}</dt><dd>{metric.value ?? 'Ürün seçimiyle netleşir'}</dd></div>)}</dl>
-        {mode === 'multimedia' && <Link className="ca-button ca-quote-button" to={`/teklif?${params.toString()}`}>Bu Ürün İçin Teklif Al <span aria-hidden="true">↗</span></Link>}
+        {mode === 'multimedia' && <Link className="ca-button ca-quote-button" to={`/teklif?${params.toString()}`}>Bu Ürün İçin Teklif Al <span aria-hidden="true"><DirectionIcon direction="right"/></span></Link>}
       </aside>
     </div>
-    {mode === 'ppf' && <div className="ppf-launch"><div><h3>Koruma kapsamını araçta seçin.</h3><p>Hazır paketle başlayın veya alanları tek tek belirleyin.</p></div><Link className="button-primary" to={'/araclar/ppf-paket-secici?'+params.toString()}>PPF Paket Seçiciyi Aç ↗</Link></div>}
+    {mode === 'ppf' && <div className="ppf-launch"><div><h3>Koruma kapsamını araçta seçin.</h3><p>Hazır paketle başlayın veya alanları tek tek belirleyin.</p></div><Link className="button-primary" to={'/araclar/ppf-paket-secici?'+params.toString()}>PPF Paket Seçiciyi Aç <DirectionIcon direction="right"/></Link></div>}
   </>;
 }
 

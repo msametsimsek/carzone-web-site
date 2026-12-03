@@ -30,8 +30,12 @@ try{
  const {default:Contact}=await vite.ssrLoadModule('/src/pages/ContactPage.tsx');
  const contact=renderToString(createElement(MemoryRouter,{initialEntries:['/iletisim?'+input.toString()]},createElement(Contact)));
  assert.ok(contact.includes('Volkswagen / Golf / 2022'));
- assert.match(contact,/readonly=""/i);
- assert.ok(contact.includes('Mesajı Kopyala'));
+ assert.doesNotMatch(contact,/readonly=""/i);
+ assert.match(contact,/<textarea[^>]*name="text"/);
+ assert.match(contact,/<form[^>]*action="https:\/\/wa\.me\/905528527619"[^>]*target="_blank"/);
+ assert.ok(contact.includes('rel="noopener noreferrer"'));
+ assert.ok(contact.includes('Gönder'));
+ assert.ok(!contact.includes('Mesajı Kopyala'));
  const escaped=new URLSearchParams({hizmet:'ppf',not:'<img src=x onerror=alert(1)>'});
  const html=renderToString(createElement(MemoryRouter,{initialEntries:['/iletisim?'+escaped.toString()]},createElement(Contact)));
  assert.equal(html.includes('<img src=x onerror='),false);

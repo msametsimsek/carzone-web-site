@@ -1,3 +1,4 @@
+import DirectionIcon from '../components/ui/DirectionIcon';
 import { Link } from 'react-router';
 import '../components/simulators/studio.css';
 import QuoteComposer from '../components/quote/QuoteComposer';
@@ -21,4 +22,4 @@ export default function ContactPage(){return <><PageHeader title="İletişim" de
     background: '#f3f3f3'
   }}
 />
-<p>Ziyaret öncesinde konum ve uygunluk bilgisini iletişime geçerek teyit edebilirsiniz.</p></div></div><div className="cz-contact-steps"><h2>Görüşmeyi birlikte hazırlayalım</h2><ol><li>Aracınızın marka, model ve yıl bilgisini ekleyin.</li><li>Simülatör tercihinizi ve beklentinizi mesajda kontrol edin.</li><li>Mesajı kopyalayıp Instagram görüşmesinde paylaşın; araç fotoğraflarını ayrıca ekleyin.</li><li>Ürün seçeneklerini, kapsamı ve randevu uygunluğunu ekiple teyit edin.</li></ol><Link to="/araclar">Seçim araçlarını keşfet ↗</Link><p><Link to="/rehber/teklif-ve-ziyaret-hazirligi">Teklif ve ziyaret hazırlığı rehberi →</Link></p></div></div></section></>}
+<p>Ziyaret öncesinde konum ve uygunluk bilgisini iletişime geçerek teyit edebilirsiniz.</p></div></div><div className="cz-contact-steps"><h2>Görüşmeyi birlikte hazırlayalım</h2><ol><li>Aracınızın marka, model ve yıl bilgisini ekleyin.</li><li>Simülatör tercihinizi ve beklentinizi mesajda kontrol edin.</li><li>Gönder düğmesiyle WhatsApp görüşmesini açın; araç fotoğraflarını görüşmeye ayrıca ekleyin.</li><li>Ürün seçeneklerini, kapsamı ve randevu uygunluğunu ekiple teyit edin.</li></ol><Link to="/araclar">Seçim araçlarını keşfet <DirectionIcon direction="right"/></Link><p><Link to="/rehber/teklif-ve-ziyaret-hazirligi">Teklif ve ziyaret hazırlığı rehberi <DirectionIcon direction="right"/></Link></p></div></div></section></>}

@@ -1,0 +1,602 @@
+/* CARZONE_MOBILE_CLEAN_V1
+   One mobile content scale. Desktop layout rules are kept in their feature files. */
+.cz-direction-icon {
+  display: inline-block;
+  width: 18px !important;
+  height: 18px !important;
+  flex: 0 0 auto;
+  vertical-align: -0.18em;
+  pointer-events: none;
+}
+.cz-product-mobile-link {
+  display: none;
+}
+@media (max-width: 767px) {
+  :root {
+    --cz-mobile-gutter: 16px;
+    --cz-mobile-section: 32px;
+  }
+  html {
+    scroll-padding-top: 68px;
+    scroll-padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+  }
+  #root main {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  #root main .container {
+    padding-inline: max(var(--cz-mobile-gutter), env(safe-area-inset-left, 0px))
+      max(var(--cz-mobile-gutter), env(safe-area-inset-right, 0px));
+  }
+  #root main h1 {
+    font-size: clamp(27px, 7vw, 32px);
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    font-weight: 600;
+  }
+  #root main h2 {
+    font-size: 23px;
+    line-height: 1.3;
+    letter-spacing: -0.025em;
+    font-weight: 600;
+  }
+  #root main h3 {
+    line-height: 1.4;
+  }
+  #root main .blog_taital::after,
+  #root main .about_taital::after,
+  #root main .models_taital::after,
+  #root main .client_taital::after {
+    display: none;
+  }
+  #root main .models_section_2 {
+    border: 1px solid #e4e8e1;
+    border-radius: 14px;
+    box-shadow: none;
+    padding: 16px;
+    margin-top: 24px;
+  }
+  #root main p {
+    line-height: 1.65;
+  }
+  #root
+    main
+    input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+  #root main select,
+  #root main textarea {
+    font-size: 16px;
+  }
+  #root main .button-primary {
+    min-height: 46px;
+    padding: 12px 16px;
+    border-radius: 11px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+    gap: 8px;
+    box-shadow: none;
+  }
+  #root .cz-notices {
+    min-height: 30px;
+    font-size: 10px;
+    background: #24313a;
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  #root .cz-notices-group {
+    padding-block: 7px;
+    gap: 30px;
+  }
+  #root .cz-notices-group > a {
+    gap: 9px;
+  }
+  #root .cz-notices-track {
+    animation-timing-function: linear;
+  }
+  #root .cz-home-page {
+    display: block;
+  }
+  #root .cz-home-service-shortcuts {
+    display: none;
+  }
+
+  /* Hero: one call to action and the interactive photo before that action. */
+  #root .cz-home-page .cz-hero-slider {
+    padding: 18px 0 24px;
+    border-radius: 0;
+    background: #1a252e;
+  }
+  #root .cz-home-page .cz-hs-controls {
+    display: block;
+    margin-bottom: 22px;
+  }
+  #root .cz-home-page .cz-hs-pickers {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3px;
+    padding: 4px;
+    border: 1px solid #ffffff14;
+    border-radius: 11px;
+    background: #ffffff05;
+  }
+  #root .cz-home-page .cz-hs-pickers button {
+    justify-content: center;
+    min-width: 0;
+    min-height: 44px;
+    padding: 8px 3px;
+    border: 0;
+    border-radius: 8px;
+    color: #c9d0d2;
+    font-size: 11px;
+    font-weight: 500;
+  }
+  #root .cz-home-page .cz-hs-pickers button span {
+    display: none;
+  }
+  #root .cz-home-page .cz-hs-pickers button[aria-pressed="true"] {
+    color: #f6d3a0;
+    background: #ffffff0c;
+    box-shadow: inset 0 -2px #d69b49;
+  }
+  #root .cz-home-page .cz-hs-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0;
+    gap: 0;
+  }
+  #root .cz-home-page .cz-hs-copy {
+    display: block;
+    order: 1;
+  }
+  #root .cz-home-page .cz-hs-kicker {
+    display: none;
+  }
+  #root .cz-home-page .cz-hs-copy h1 {
+    order: 1;
+    padding: 0;
+    margin: 0;
+    max-width: 480px;
+    font-size: clamp(27px, 7vw, 30px);
+    font-weight: 600;
+    line-height: 1.22;
+    letter-spacing: -0.03em;
+  }
+  #root .cz-home-page .cz-hs-description {
+    order: 2;
+    min-height: 0;
+    margin-top: 12px;
+    font-size: 13px;
+    line-height: 1.65;
+    color: #b8c2c8;
+  }
+  #root .cz-home-page .cz-hs-visual {
+    order: 3;
+    margin-top: 18px;
+  }
+  #root .cz-home-page .cz-hs-frame {
+    border-radius: 13px;
+    border-color: #ffffff14;
+  }
+  #root .cz-home-page .cz-hs-caption {
+    min-height: 0;
+    margin: 9px 0 0;
+    color: #9eacb4;
+    font-size: 10px;
+    line-height: 1.5;
+  }
+  #root .cz-home-page .cz-hs-actions {
+    order: 4;
+    display: flex;
+    margin-top: 18px;
+    gap: 0;
+  }
+  #root .cz-home-page .cz-hs-actions .button-primary {
+    width: 100%;
+    justify-content: center;
+  }
+  #root .cz-home-page .cz-hs-actions > a:not(.button-primary) {
+    display: none;
+  }
+  #root .cz-home-page .cz-hs-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    margin: 0;
+  }
+  #root .cz-home-page .cz-hs-labels {
+    inset: 7px 7px auto;
+  }
+  #root .cz-home-page .cz-hs-labels span {
+    border-radius: 5px;
+    font-size: 8px;
+    padding: 5px 6px;
+  }
+  #root .cz-home-page .cz-hs-divider span {
+    width: 36px;
+    height: 36px;
+    box-shadow: 0 1px 7px #0002;
+  }
+
+  /* Featured services become a compact visual list, without a second chip menu. */
+  #root .cz-home-page .cz-home-featured {
+    padding: var(--cz-mobile-section) 0;
+  }
+  #root .cz-home-page .cz-home-featured .blog_taital {
+    text-align: left;
+    margin: 0;
+    padding: 0;
+    font-size: 23px;
+    text-transform: none;
+  }
+  #root .cz-home-page .featured-grid {
+    margin: 20px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  #root .cz-home-page .featured-grid > article {
+    display: grid;
+    grid-template-columns: 86px minmax(0, 1fr);
+    gap: 4px 15px;
+    padding: 16px 0;
+    border-bottom: 1px solid #e8ece7;
+    min-width: 0;
+  }
+  #root .cz-home-page .featured-grid > article:first-child {
+    padding-top: 0;
+  }
+  #root .cz-home-page .featured-grid .blog_img {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    align-self: start;
+    width: 86px;
+    border-radius: 11px;
+  }
+  #root .cz-home-page .featured-grid .blog_img img {
+    width: 86px;
+    height: 90px;
+    aspect-ratio: auto;
+    object-fit: cover;
+  }
+  #root .cz-home-page .featured-grid .blog_box {
+    grid-column: 2;
+    padding: 0;
+  }
+  #root .cz-home-page .featured-grid h3 {
+    text-align: left;
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    text-transform: none;
+  }
+  #root .cz-home-page .featured-grid .lorem_text {
+    width: 100%;
+    max-width: none;
+    margin: 6px 0 0;
+    padding: 0;
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: left;
+  }
+  #root .cz-home-page .featured-grid .read_bt {
+    grid-column: 2;
+    width: auto;
+    margin: 0;
+    text-align: left;
+    padding: 0;
+  }
+  #root .cz-home-page .featured-grid .read_bt a {
+    justify-content: flex-start;
+    min-width: 0;
+    min-height: 44px;
+    padding: 5px 0;
+    gap: 6px;
+    background: transparent;
+    color: #8b602b;
+    font-size: 12px;
+  }
+  #root .cz-home-page .cz-home-photo-note {
+    margin: 14px 0 0;
+    text-align: left;
+    font-size: 10px;
+  }
+
+  /* Tool details stay on tool pages; these four entries are just the gateway. */
+  #root .cz-home-page .cz-tool-section {
+    padding-block: var(--cz-mobile-section);
+    border-top: 1px solid #ebeee9;
+  }
+  #root .cz-home-page .cz-tool-section .cz-studio-heading {
+    margin: 0 0 20px;
+  }
+  #root .cz-home-page .cz-tool-section .cz-kicker {
+    display: none;
+  }
+  #root .cz-home-page .cz-tool-section h2 {
+    margin: 0 0 8px;
+    padding: 0;
+  }
+  #root .cz-home-page .cz-tool-section .cz-studio-heading > p:last-child {
+    margin: 0;
+    font-size: 13px;
+    color: #65716b;
+  }
+  #root .cz-home-page .cz-tool-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  #root .cz-home-page .cz-tool-card {
+    padding: 15px;
+    min-width: 0;
+    border: 1px solid #e6eae3;
+    border-radius: 12px;
+    box-shadow: none;
+    background: #f7f8f5;
+  }
+  #root .cz-home-page .cz-tool-card > span {
+    font-size: 8px;
+    letter-spacing: 0.06em;
+    color: #78644b;
+  }
+  #root .cz-home-page .cz-tool-card h3 {
+    margin: 8px 0 0;
+    padding: 0;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  #root .cz-home-page .cz-tool-card > p {
+    display: none;
+  }
+  #root .cz-home-page .cz-tool-card > strong {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 12px;
+    font-size: 11px;
+    font-weight: 500;
+    color: #8a6231;
+  }
+
+  /* Home products are previews; quantity, vehicle and order remain on /urunler. */
+  #root .cz-home-page .cz-products-section {
+    padding: var(--cz-mobile-section) 0;
+    background: #f5f6f2;
+  }
+  #root .cz-home-page .cz-products-heading {
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+  #root .cz-home-page .cz-products-heading .cz-commerce-kicker {
+    display: none;
+  }
+  #root .cz-home-page .cz-products-heading h2 {
+    margin: 0;
+    padding: 0;
+  }
+  #root .cz-home-page .cz-products-heading p {
+    font-size: 12px;
+    margin: 8px 0 0;
+  }
+  #root .cz-home-page .cz-products-heading > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    font-size: 12px;
+  }
+  #root .cz-home-page .cz-product-grid {
+    gap: 10px;
+  }
+  #root .cz-home-page .cz-product-preview {
+    display: grid;
+    grid-template-columns: 82px minmax(0, 1fr);
+    align-items: center;
+    padding: 12px;
+    gap: 14px;
+    border-radius: 13px;
+    border-color: #e4e8e0;
+  }
+  #root .cz-home-page .cz-product-preview .cz-product-photo {
+    width: 82px;
+    height: 90px;
+    aspect-ratio: auto;
+    border-radius: 9px;
+  }
+  #root .cz-home-page .cz-product-preview .cz-product-badge {
+    top: 4px;
+    left: 4px;
+    padding: 3px 4px;
+    border-radius: 4px;
+    font-size: 9px;
+  }
+  #root .cz-home-page .cz-product-preview .cz-product-content {
+    padding: 0;
+  }
+  #root .cz-home-page .cz-product-preview .cz-commerce-kicker {
+    display: none;
+  }
+  #root .cz-home-page .cz-product-preview h3 {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.4;
+    min-height: 0;
+  }
+  #root .cz-home-page .cz-product-preview .cz-product-content > p {
+    display: none;
+  }
+  #root .cz-home-page .cz-product-preview .cz-product-price {
+    display: block;
+    font-size: 11px;
+    font-weight: 400;
+    color: #65716b;
+    margin: 6px 0 0;
+  }
+  #root .cz-home-page .cz-product-preview .cz-product-purchase {
+    display: none;
+  }
+  #root .cz-home-page .cz-product-preview .cz-product-mobile-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 44px;
+    font-size: 12px;
+    color: #8b602b;
+  }
+
+  #root .cz-home-page > .about_section {
+    display: none;
+  }
+  #root .cz-home-page .cz-guidance {
+    padding: var(--cz-mobile-section) 0;
+    background: #f7f8f5;
+  }
+  #root .cz-home-page .cz-guidance-heading,
+  #root .cz-home-page .cz-goals {
+    display: none;
+  }
+  #root .cz-home-page .cz-steps {
+    margin: 0 0 32px;
+  }
+  #root .cz-home-page .cz-steps h2 {
+    margin: 0;
+    padding: 0;
+  }
+  #root .cz-home-page .cz-steps ol {
+    gap: 15px;
+    margin: 20px 0;
+  }
+  #root .cz-home-page .cz-steps li {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 4px 12px;
+    border: 0;
+    padding: 0;
+  }
+  #root .cz-home-page .cz-steps li > span {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    background: #eaede6;
+    color: #7c745e;
+    font-size: 10px;
+  }
+  #root .cz-home-page .cz-steps h3 {
+    grid-column: 2;
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  #root .cz-home-page .cz-steps li p {
+    grid-column: 2;
+    margin: 0;
+    font-size: 12px;
+    color: #65716b;
+  }
+  #root .cz-home-page .cz-steps > .button-primary {
+    background: #e9ede6;
+    color: #354438;
+    font-weight: 500;
+  }
+  #root .cz-home-page .cz-faq > .cz-kicker {
+    display: none;
+  }
+  #root .cz-home-page .cz-faq h2 {
+    font-size: 22px;
+    margin: 0;
+    padding: 0;
+  }
+  #root .cz-home-page .cz-faq > div {
+    margin-top: 16px;
+  }
+  #root .cz-home-page .cz-faq summary {
+    padding: 15px 0;
+    font-size: 13px;
+  }
+  #root .cz-home-page .cz-faq details > p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+  #root .cz-corporate-footer .cz-footer-grid {
+    padding-top: 30px;
+    gap: 24px 16px;
+  }
+  #root .cz-corporate-footer nav a {
+    min-height: 44px;
+  }
+  #root .cz-campaign-modal {
+    border-radius: 17px;
+  }
+  #root .cz-campaign-modal .cz-modal-content h2 {
+    font-size: 23px;
+  }
+  #root .cz-campaign-modal .cz-modal-content {
+    padding: 22px;
+  }
+}
+@media (max-width: 359px) {
+  #root .cz-home-page .cz-hs-pickers button {
+    font-size: 10px;
+  }
+  #root .cz-home-page .cz-hs-copy h1 {
+    font-size: 26px;
+  }
+  #root .cz-home-page .cz-tool-card {
+    padding: 12px;
+  }
+  #root .cz-home-page .cz-product-preview {
+    grid-template-columns: 70px minmax(0, 1fr);
+    gap: 10px;
+  }
+  #root .cz-home-page .cz-product-preview .cz-product-photo {
+    width: 70px;
+  }
+}
+/* Purchase disclosure is available only on phone catalog cards. */
+.cz-product-order-toggle {
+  display: none;
+}
+.cz-product-purchase > small {
+  display: block;
+  margin-top: 14px;
+  color: #6e7a80;
+  font-size: 11px;
+  line-height: 1.65;
+}
+@media (max-width: 767px) {
+  #root .cz-product-card:not(.cz-product-preview) .cz-product-order-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    min-height: 46px;
+    padding: 11px 13px;
+    margin-top: 12px;
+    border: 1px solid #dfe5dc;
+    border-radius: 10px;
+    background: #f3f5f0;
+    color: #3e4f46;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+  #root .cz-product-card:not(.cz-product-preview) .cz-product-purchase {
+    display: none;
+    margin-top: 16px;
+  }
+  #root
+    .cz-product-card:not(.cz-product-preview)
+    .cz-product-purchase.is-expanded {
+    display: block;
+  }
+}

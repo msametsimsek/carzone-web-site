@@ -1,3 +1,4 @@
+import DirectionIcon from '../ui/DirectionIcon';
 import { Fragment, useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router';
 import { navigation } from '../../data/content';
@@ -74,7 +75,7 @@ export default function Header() {
                 {label}<Chevron />
               </button>
               <ul id={'cz-subnav-' + group} className="cz-subnav" hidden={!expanded} aria-label={label}>
-                {items.map(item => <li key={item.to}><NavLink to={item.to} end className={({ isActive }) => isActive ? 'is-current' : ''}>{item.title}<span aria-hidden="true">↗</span></NavLink></li>)}
+                {items.map(item => <li key={item.to}><NavLink to={item.to} end className={({ isActive }) => isActive ? 'is-current' : ''}>{item.title}<span aria-hidden="true"><DirectionIcon direction="right"/></span></NavLink></li>)}
               </ul>
             </> : <NavLink to={url} end={url === '/'} className={({ isActive }) => 'nav-link ' + (isActive ? 'active' : '')}>{label}</NavLink>}
           </li></Fragment>;

@@ -52,8 +52,8 @@ export const serviceGuides:Record<string,ServiceGuide> = {
 export const generalQuestions:Question[]=[
  {question:'Teklif hazırlamak için hangi bilgiler gerekiyor?',answer:'İlgilendiğiniz hizmet, aracınızın marka, model ve yılı yeterli bir başlangıçtır. Not ve mevcut donanım bilgilerini de talebinize ekleyebilirsiniz.'},
  {question:'PPF koruma alanlarını nasıl seçebilirim?',answer:'PPF Paket Seçicide hazır bir kapsam seçebilir veya araç üzerindeki boyalı alanlara dokunabilirsiniz. Tam Gövdeyi seçtikten sonra istediğiniz bölgeyi ayrıca kaldırabilirsiniz.'},
- {question:'Hazırladığım talep otomatik gönderiliyor mu?',answer:'Hayır. Önce teklif mesajınızı görürsünüz. Metni kopyalayıp Instagram üzerinden kendiniz gönderebilirsiniz.'},
+ {question:'Hazırladığım talep otomatik gönderiliyor mu?',answer:'Hayır. Önce teklif mesajınızı görürsünüz. Gönder düğmesi WhatsApp sohbetini açar; son gönderimi WhatsApp içinde siz onaylarsınız.'},
  {question:'Neden sabit bir fiyat gösterilmiyor?',answer:'Teklifin araç, kapsam ve seçilecek ürün üzerinden değerlendirilmesi gerekiyor. Talebinizi hazırlayıp kapsam, ürün ve fiyat bilgisini birlikte isteyebilirsiniz.'},
  {question:'Uygulama süresini nereden öğrenebilirim?',answer:'Mesajınızda uygun olduğunuz zamanı belirtip seçtiğiniz hizmetin süre ve randevu bilgisini görüşebilirsiniz.'},
- {question:'Araç fotoğraflarımı nereden paylaşabilirim?',answer:'Fotoğrafları Instagram görüşmesinde paylaşabilirsiniz. Teklif hazırlama alanına dosya yüklenmez.'}
+ {question:'Araç fotoğraflarımı nereden paylaşabilirim?',answer:'Fotoğrafları WhatsApp veya Instagram görüşmesinde paylaşabilirsiniz. Teklif hazırlama alanına dosya yüklenmez.'}
 ];

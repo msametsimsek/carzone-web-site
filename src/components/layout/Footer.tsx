@@ -1,3 +1,4 @@
+import DirectionIcon from '../ui/DirectionIcon';
 // CARZONE_CORPORATE_FOOTER_V1
 import { Link } from 'react-router';
 import { navigation, brand, instagram, maps } from '../../data/content';
@@ -15,7 +16,7 @@ export default function Footer(){
           Boya koruma, multimedya ve araç içi kişiselleştirme çözümleri.
         </p>
         <a className="cz-footer-social" href={instagram}
-          target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          target="_blank" rel="noopener noreferrer">Instagram <DirectionIcon direction="external"/></a>
       </div>
 
       <nav aria-label="Alt menü">
@@ -47,12 +48,12 @@ export default function Footer(){
         </a>
         <address>Gülabibey Mahallesi,<br/>Cemilbey Caddesi</address>
         <a href={maps} target="_blank" rel="noopener noreferrer">
-          Yol tarifi alın ↗
+          Yol tarifi alın <DirectionIcon direction="external"/>
         </a>
         <a className="cz-footer-whatsapp"
           href="https://wa.me/905528527619"
           target="_blank" rel="noopener noreferrer">
-          WhatsApp üzerinden ulaşın ↗
+          WhatsApp üzerinden ulaşın <DirectionIcon direction="external"/>
         </a>
       </div>
     </div>
@@ -60,7 +61,7 @@ export default function Footer(){
     <div className="container cz-footer-bottom">
       <p>© {new Date().getFullYear()} {brand}.</p>
       <p>Tasarım ve geliştirme · <a href="https://megriva.com"
-        target="_blank" rel="noopener noreferrer">Megriva ↗</a></p>
+        target="_blank" rel="noopener noreferrer">Megriva <DirectionIcon direction="external"/></a></p>
     </div>
   </footer>;
 }

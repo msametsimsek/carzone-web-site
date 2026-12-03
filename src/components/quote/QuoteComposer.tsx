@@ -1,3 +1,4 @@
+import DirectionIcon from '../ui/DirectionIcon';
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { instagram } from '../../data/content';
@@ -57,7 +58,7 @@ function MessageEditor({
             className="button-primary"
             disabled={!message.trim()}
           >
-            Gönder ↗
+            Gönder <DirectionIcon direction="external"/>
           </button>
 
           <a
@@ -66,7 +67,7 @@ function MessageEditor({
             rel="noopener noreferrer"
             className="cz-outline-link"
           >
-            Instagram’ı Aç ↗
+            Instagram’ı Aç <DirectionIcon direction="external"/>
           </a>
         </div>
       </form>
@@ -77,7 +78,7 @@ function MessageEditor({
       </p>
 
       <Link className="cz-text-link" to={'/teklif?' + query}>
-        Araç ve talep bilgilerini düzenle →
+        Araç ve talep bilgilerini düzenle <DirectionIcon direction="right"/>
       </Link>
     </section>
   );

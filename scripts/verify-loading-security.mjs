@@ -5,7 +5,7 @@ import { renderToPipeableStream } from 'react-dom/server';
 import { MemoryRouter } from 'react-router';
 import { Writable } from 'node:stream';
 import { readFileSync, readdirSync, existsSync, statSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, resolve } from 'node:path';
 
 const vite = await createServer({server:{middlewareMode:true,warmup:{clientFiles:[]}},appType:'custom'});
 const results = [];
@@ -62,7 +62,7 @@ try {
   assert.ok(!/fonts\.googleapis\.com|fonts\.gstatic\.com/.test(html),'External fonts');
   const css=readFileSync('public/fonts/poppins.css','utf8');
   for(const match of css.matchAll(/url\(([^)]+)\)/g)){
-    const bytes=readFileSync('public'+match[1]);
+    const bytes=readFileSync(match[1].startsWith('/')?'public'+match[1]:resolve('public/fonts',match[1]));
     assert.equal(bytes.subarray(0,4).toString(),'wOF2');
   }
   assert.ok(css.includes('U+0100-02BA'),'Turkish extended font range');

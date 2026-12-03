@@ -1,3 +1,4 @@
+import DirectionIcon from '../components/ui/DirectionIcon';
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import ToolShell, { ShareSelection } from '../components/simulators/ToolShell';
@@ -45,7 +46,7 @@ export default function TintSimulatorPage() {
           <p className="cz-kicker">2 / KOYULUĞU AYARLAYIN</p>
           <label htmlFor="cz-tint-darkness">Ek koyuluk <strong>{!first ? 'Cam seçin' : mixed ? 'Farklı tonlar' : '%' + darknessFromTone(tone)}</strong></label>
           <input id="cz-tint-darkness" type="range" min="0" max="95" step="1" value={darknessFromTone(tone)} disabled={!first} aria-describedby="cz-tint-range-help" aria-valuetext={mixed ? 'Seçili camlarda farklı tonlar var; değişiklik hepsine uygulanır' : 'Ek koyuluk yüzde ' + darknessFromTone(tone)} onChange={e => setTone(toneFromDarkness(Number(e.target.value)))}/>
-          <div className="cz-tint-range-ends"><span>Ek ton yok</span><span>Daha koyu →</span></div>
+          <div className="cz-tint-range-ends"><span>Ek ton yok</span><span>Daha koyu <DirectionIcon direction="right"/></span></div>
           <p id="cz-tint-range-help">{!first ? 'Barı kullanmak için en az bir cam grubu seçin.' : mixed ? 'Seçili camlarda farklı tonlar var. Barı hareket ettirdiğinizde hepsine aynı ton uygulanır.' : 'Bar yalnızca seçili camları değiştirir; sağa gittikçe koyuluk artar.'}</p>
           <p className="cz-tint-selection" role="status">{first ? selected.length + ' grup seçili: ' + names : 'Cam seçilmedi.'}</p>
           <button className="cz-secondary" type="button" disabled={!first} onClick={() => setTone('yok')}>Seçili camların ek tonunu kaldır</button>
@@ -55,11 +56,11 @@ export default function TintSimulatorPage() {
           <p>Bu ayar aşağıdaki hesapları değiştirir. Görseli koyulaştırmak için yukarıdaki ek koyuluk barını kullanın. %80 bir örnek varsayımdır.</p>
         </details>
         <dl className="cz-metrics">{windows.map(w => <div key={w.id}><dt>{w.label} · tahmini toplam VLT</dt><dd>%{format(transmission(state.glass, state.tones[w.id] === 'yok' ? 100 : Number(state.tones[w.id].slice(1))))}</dd></div>)}</dl>
-        <Link className="button-primary" to={'/teklif?' + quote}>Bu seçim için teklif al ↗</Link>
-        {first && !mixed && <Link to={'/araclar/cam-filmi-gecirgenlik-hesaplayici?' + calc}>Seçili tonun hesabını incele →</Link>}
+        <Link className="button-primary" to={'/teklif?' + quote}>Bu seçim için teklif al <DirectionIcon direction="right"/></Link>
+        {first && !mixed && <Link to={'/araclar/cam-filmi-gecirgenlik-hesaplayici?' + calc}>Seçili tonun hesabını incele <DirectionIcon direction="right"/></Link>}
         <ShareSelection/>
       </aside>
     </div>
-    <div className="cz-info"><h2>Ton seçimi, ürün seçiminin ilk adımıdır.</h2><p>Ek koyuluk görsel bir tercihtir; teknik film VLT değeri barın ters yönünde değişir. Kaynak fotoğrafın gerçek geçirgenliği bilinmez. Ön ve arka cam bu açıdan görünmez; seçimleri teklif mesajına eklenir. Ürün belgesi ve araç üzerinde numuneyle karar verin.</p><Link to="/rehber/cam-filmi-simulatoru-nasil-kullanilir">Simülatör kullanım rehberi ↗</Link></div>
+    <div className="cz-info"><h2>Ton seçimi, ürün seçiminin ilk adımıdır.</h2><p>Ek koyuluk görsel bir tercihtir; teknik film VLT değeri barın ters yönünde değişir. Kaynak fotoğrafın gerçek geçirgenliği bilinmez. Ön ve arka cam bu açıdan görünmez; seçimleri teklif mesajına eklenir. Ürün belgesi ve araç üzerinde numuneyle karar verin.</p><Link to="/rehber/cam-filmi-simulatoru-nasil-kullanilir">Simülatör kullanım rehberi <DirectionIcon direction="right"/></Link></div>
   </ToolShell>;
 }

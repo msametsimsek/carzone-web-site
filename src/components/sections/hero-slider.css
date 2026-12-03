@@ -152,3 +152,10 @@
   .cz-hs-labels { inset:8px 8px auto; }
   .cz-hs-labels span { font-size:9px;padding:5px 7px; }
 }
+/* Reading order stays title → preview → action on phones. */
+@media(min-width:992px) {
+  .cz-hs-grid { grid-template-areas: "copy visual" "actions visual"; row-gap: 0; }
+  .cz-hs-copy { grid-area: copy; align-self: end; }
+  .cz-hs-visual { grid-area: visual; }
+  .cz-hs-actions { grid-area: actions; align-self: start; }
+}

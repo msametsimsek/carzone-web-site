@@ -1,3 +1,4 @@
+import DirectionIcon from '../ui/DirectionIcon';
 import { publicAsset } from '../../lib/publicAsset';
 import {useEffect,useId,useRef,useState} from 'react';
 import {Link,useLocation} from 'react-router';
@@ -18,5 +19,5 @@ export default function CampaignPopup(){
   return()=>{clearTimeout(timer);if(dialog.current?.open)dialog.current.close();restore.current?.();restore.current=null;};
  },[pathname]);
  if(!popup.enabled)return null;
- return <dialog ref={dialog} className="cz-campaign-modal" aria-labelledby={id+'-title'} aria-describedby={id+'-text'} onClose={closed} onClick={e=>{if(e.target!==e.currentTarget)return;const r=e.currentTarget.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.currentTarget.close();}}><form method="dialog" className="cz-modal-close"><button type="submit" autoFocus aria-label="Tanıtım penceresini kapat">×</button></form>{imageReady&&popup.image&&<img className="cz-modal-image" src={publicAsset(popup.image)} alt={popup.imageAlt} decoding="async"/>}<div className="cz-modal-content"><p className="cz-commerce-kicker">{popup.badge}</p><h2 id={id+'-title'}>{popup.title}</h2><p id={id+'-text'}>{popup.text}</p><Link className="button-primary" to={localLink(popup.href)} onClick={()=>dialog.current?.close()}>{popup.buttonLabel} ↗</Link></div></dialog>;
+ return <dialog ref={dialog} className="cz-campaign-modal" aria-labelledby={id+'-title'} aria-describedby={id+'-text'} onClose={closed} onClick={e=>{if(e.target!==e.currentTarget)return;const r=e.currentTarget.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.currentTarget.close();}}><form method="dialog" className="cz-modal-close"><button type="submit" autoFocus aria-label="Tanıtım penceresini kapat">×</button></form>{imageReady&&popup.image&&<img className="cz-modal-image" src={publicAsset(popup.image)} alt={popup.imageAlt} decoding="async"/>}<div className="cz-modal-content"><p className="cz-commerce-kicker">{popup.badge}</p><h2 id={id+'-title'}>{popup.title}</h2><p id={id+'-text'}>{popup.text}</p><Link className="button-primary" to={localLink(popup.href)} onClick={()=>dialog.current?.close()}>{popup.buttonLabel} <DirectionIcon direction="right"/></Link></div></dialog>;
 }
